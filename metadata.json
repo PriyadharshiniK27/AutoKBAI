@@ -1,0 +1,5 @@
+{
+  "name": "AutoKB AI",
+  "description": "Automatically analyze customer support conversations and generate structured knowledge base articles using AI.",
+  "requestFramePermissions": []
+}
